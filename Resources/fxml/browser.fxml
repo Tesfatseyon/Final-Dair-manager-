@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controller.BrowserController" spacing="8">
+    <HBox spacing="8" alignment="CENTER_LEFT" styleClass="toolbar">
+        <Button fx:id="openBtn" text="Open"/>
+        <Button fx:id="renameBtn" text="Rename"/>
+        <Button fx:id="deleteBtn" text="Delete"/>
+    </HBox>
+    <ListView fx:id="listView" prefHeight="600"/>
+</VBox>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane fx:id="root" xmlns:fx="http://javafx.com/fxml" fx:controller="controller.DashboardController">
+    <left>
+        <VBox spacing="10" alignment="TOP_CENTER" prefWidth="220" styleClass="nav-pane">
+            <Label text="Diary Manager" styleClass="title"/>
+            <ToggleButton fx:id="editorToggle" text="Editor" selected="true"/>
+            <ToggleButton fx:id="browserToggle" text="Browser"/>
+            <ToggleButton fx:id="searchToggle" text="Search"/>
+            <Separator/>
+            <Button fx:id="themeToggle" text="Toggle Theme"/>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="content"/>
+    </center>
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <!-- Corrected padding definition -->
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Status:"/>
+            <Label fx:id="statusLabel" text="Ready"/>
+        </HBox>
+    </bottom>
+</BorderPane>

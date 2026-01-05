@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.web.HTMLEditor?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controller.EditorController" spacing="8">
+    <HBox spacing="8" alignment="CENTER_LEFT" styleClass="toolbar">
+        <Button fx:id="newBtn" text="New"/>
+        <Button fx:id="saveBtn" text="Save"/>
+    </HBox>
+    <HTMLEditor fx:id="htmlEditor" prefHeight="600"/>
+</VBox>

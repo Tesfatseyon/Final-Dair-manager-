@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="controller.SearchController" spacing="8">
+    <HBox spacing="8" alignment="CENTER_LEFT" styleClass="toolbar">
+        <Label text="Search:"/>
+        <TextField fx:id="searchField" promptText="Title or content..."/>
+    </HBox>
+    <ListView fx:id="results" prefHeight="600"/>
+</VBox>
